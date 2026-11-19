@@ -57,5 +57,8 @@ return {
     'postcss.config.cjs',
     'postcss.config.mjs',
     'postcss.config.ts',
+    -- Tailwind v4 / zero-config projects:
+    'package.json',
+    'vite.config.ts',
   },
 }
